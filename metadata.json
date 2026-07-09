@@ -1,0 +1,6 @@
+{
+  "name": "Gyan Vistar Coaching Centre",
+  "description": "A premium modern app for Gyan Vistar Coaching Centre with student dashboard, teacher panel, dynamic notes, attendance tracker, and fee status, secured by a custom passcode screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
